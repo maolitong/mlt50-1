@@ -1,0 +1,210 @@
+{
+  "total": 1,
+  "results": [
+    {
+      "task_id": "task_13130ab7f50148ee",
+      "document_id": "DOC001",
+      "document_type": "indictment",
+      "template_name": "indictment_standard",
+      "overall_confidence": 0.244,
+      "status": "completed",
+      "created_at": "2026-06-20T03:23:36.852998",
+      "updated_at": "2026-06-20T03:23:36.854510",
+      "fields": {
+        "document_title": {
+          "field_name": "document_title",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "plaintiff_name": {
+          "field_name": "plaintiff_name",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "plaintiff_gender": {
+          "field_name": "plaintiff_gender",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "plaintiff_id_card": {
+          "field_name": "plaintiff_id_card",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "plaintiff_address": {
+          "field_name": "plaintiff_address",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "plaintiff_phone": {
+          "field_name": "plaintiff_phone",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "defendant_name": {
+          "field_name": "defendant_name",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "defendant_address": {
+          "field_name": "defendant_address",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "cause_of_action": {
+          "field_name": "cause_of_action",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "court_name": {
+          "field_name": "court_name",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "claim_amount": {
+          "field_name": "claim_amount",
+          "field_type": "money",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "claims": {
+          "field_name": "claims",
+          "field_type": "list",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "facts": {
+          "field_name": "facts",
+          "field_type": "text",
+          "value": "原、被告系朋友关系。2022年6月15日，被告因经营需要向原告借款人民币500,000元，双方签订了《借款合同》，约定借款期限为6个月，年利率为6%。原告于当日通过银行转账方式将500,000元转入被告指定的银行账户。借款期限届满后，被告未能按时还款，经原告多次催讨未果。 为维护原告的合法权益，特向贵院提起诉讼，请求依法判决。 证据和证据来源，证人姓名和住所",
+          "raw_value": "原、被告系朋友关系。2022年6月15日，被告因经营需要向原告借款人民币500,000元，双方签订了《借款合同》，约定借款期限为6个月，年利率为6%。原告于当日通过银行转账方式将500,000元转入被告指定的银行账户。借款期限届满后，被告未能按时还款，经原告多次催讨未果。 为维护原告的合法权益，特向贵院提起诉讼，请求依法判决。 证据和证据来源，证人姓名和住所",
+          "confidence": 0.5,
+          "source_text": "3. 请求判令被告承担本案诉讼费用。 事实与理由： 原、被告系朋友关系。2022年6月15日，被告因经营需要向原告借款人民币500,000元，双方签订了《借款合同》，约定借款期限为6个月，年利率为6%。原告于当日通过银行转账方式将500,000元转入被告指定的银行账户。借款期限届满后，被告未能按时还款，经原告多次催讨未果。 为维护原告的合法权益，特向贵院提起诉讼，请求依法判决。 证据和证据来源，证人姓名和住所：",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "evidence_list": {
+          "field_name": "evidence_list",
+          "field_type": "list",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        },
+        "lawsuit_date": {
+          "field_name": "lawsuit_date",
+          "field_type": "date",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": false,
+          "validation_errors": [
+            "必填字段不能为空"
+          ],
+          "is_manual_edited": false
+        },
+        "plaintiff_signature": {
+          "field_name": "plaintiff_signature",
+          "field_type": "string",
+          "value": null,
+          "raw_value": "",
+          "confidence": 0.0,
+          "source_text": "",
+          "is_valid": true,
+          "validation_errors": [],
+          "is_manual_edited": false
+        }
+      },
+      "metadata": {
+        "processing_time": 0.002
+      }
+    }
+  ]
+}
